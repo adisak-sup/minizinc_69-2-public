@@ -1,0 +1,17 @@
+% Workshop 2B — ชุดข้อมูลที่ 2: 3 คลัง 5 ศูนย์พักพิง
+n_warehouses = 3;
+n_shelters = 5;
+warehouse_name = ["chonburi", "chachoengsao", "rayong"];
+shelter_name   = ["school_a", "temple_b", "gym_c", "hall_d", "camp_e"];
+
+supply = [260, 200, 220];
+demand = [110, 140, 90, 120, 150];
+
+%          sch_a tmp_b gym_c hall_d camp_e
+cost = [|    5,    8,    6,    9,    12
+        |    7,    4,    9,    3,    10
+        |   11,    9,    4,    8,     3 |];
+
+route_cap = [| 110, 100,  90,   0,  60
+             |  60, 140,   0, 120,  40
+             |   0,  50,  90,  80, 100 |];
