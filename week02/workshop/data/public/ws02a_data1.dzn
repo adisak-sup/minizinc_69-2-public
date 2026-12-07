@@ -1,0 +1,19 @@
+% Workshop 2A — ชุดข้อมูลที่ 1: โรงงานเล็ก 5 สินค้า 4 ทรัพยากร
+n_products = 5;
+n_resources = 4;
+product_name  = ["table", "chair", "bookshelf", "wardrobe", "stool"];
+resource_name = ["wood_sheet", "carpenter_hr", "paint_hr", "hardware_set"];
+
+profit   = [1200, 450, 1300, 3200, 200];
+capacity = [  60,  160,  50,   40];
+
+%        wood carp paint hw
+use = [|  4,   6,   2,   1     % table
+       |  1,   3,   1,   1     % chair
+       |  3,   5,   3,   2     % bookshelf
+       |  8,  12,   4,   4     % wardrobe
+       |  1,   1,   1,   0 |]; % stool
+
+min_order = [3, 8, 1, 1, 0];
+is_large  = [false, false, true, true, false];
+store_space = 3;
