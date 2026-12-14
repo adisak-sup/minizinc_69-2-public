@@ -1,0 +1,16 @@
+% Workshop 3A — ชุดข้อมูลที่ 1: ผู้สมัคร 6 คน กรรมการ 4 คน 2 ช่วง ช่วงละ 3 คิว
+CANDIDATE   = {Anan, Busaba, Chai, Dao, Ekachai, Fah};
+INTERVIEWER = {HR, Lead, CTO, DevA};
+n_sessions        = 2;      % ช่วงสัมภาษณ์ (ครึ่งวัน)
+slots_per_session = 3;      % ช่วงละกี่คิว
+max_per_session   = 2;      % กรรมการแต่ละคนอยากสัมภาษณ์ไม่เกินช่วงละกี่คน
+
+% panel[i,c] = 1 ถ้ากรรมการ i ต้องสัมภาษณ์ผู้สมัคร c
+%          Anan     Busaba   Chai     Dao      Ekachai  Fah
+panel = [| 1,       0,       1,       1,       0,       0  % HR
+         | 1,       1,       0,       0,       0,       1  % Lead
+         | 0,       0,       0,       0,       1,       0  % CTO
+         | 0,       1,       1,       1,       1,       1 |];  % DevA
+
+% earliest[c] = คิวแรกที่ผู้สมัคร c มาถึงได้
+earliest = [5, 4, 1, 1, 1, 4];
