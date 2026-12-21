@@ -1,0 +1,5 @@
+% v2: จำนวน TA ที่แต่ละวิชาต้องการ (วิชาที่มีแล็บหลาย section ต้องการ 2 คน)
+%        Prog DataStr Digital Micro Network OS Database AI
+need = [    2,      2,      1,    2,      1,  1,       2, 1 ];
+% need = [    2,      2,      1,    2,      1,  1,       1, 2 ];
+% need = [    1,      2,      1,    2,      2,  2,       1, 1 ];
