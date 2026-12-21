@@ -1,0 +1,18 @@
+% ข้อมูลจัด TA ภาคเรียนหน้า: TA 12 คน, วิชาที่มีแล็บ 8 วิชา
+TA     = {Ann, Bank, Cream, Dew, Earth, Fah, Golf, Hong, Ice, Jay, Kim, Lek};
+COURSE = {Prog, DataStr, Digital, Micro, Network, OS, Database, AI};
+
+% ใบสมัครจาก Google Form: 1 แถว = (TA, วิชา, ความอยากสอน 1-3)
+% ไม่ได้สมัครวิชาไหน = สอนวิชานั้นไม่ได้
+apps = [ (Ann,   Prog,     3), (Ann,   DataStr,  2),
+         (Bank,  Digital,  3), (Bank,  Micro,    3),
+         (Cream, AI,       3), (Cream, Database, 2), (Cream, Prog, 1),
+         (Dew,   Network,  3), (Dew,   OS,       2),
+         (Earth, Micro,    3), (Earth, Digital,  2),
+         (Fah,   AI,       3), (Fah,   Database, 2),
+         (Golf,  OS,       3), (Golf,  Network,  1), (Golf,  Prog, 1),
+         (Hong,  DataStr,  3), (Hong,  Prog,     2),
+         (Ice,   Prog,     3), (Ice,   AI,       1),
+         (Jay,   Network,  2), (Jay,   Database, 2),
+         (Kim,   Digital,  2), (Kim,   Micro,    1), (Kim,   OS,   1),
+         (Lek,   AI,       2), (Lek,   DataStr,  2) ];

@@ -1,0 +1,38 @@
+% Workshop 4A — ชุดข้อมูลที่ 2: 8 กลุ่ม, 10 หัวข้อ, ใบยื่น 31 แถว
+GROUP = {Alpha, Bravo, Charlie, Delta, Echo, Foxtrot, Golf, Hotel};
+TOPIC = {Chatbot, Parking, Canteen, Library, Drone, SmartFarm, Shuttle, Energy, Clinic, Locker};
+
+% bids: 1 แถว = (กลุ่ม, หัวข้อ, คะแนนความอยากทำ 1-5) กลุ่มได้เฉพาะหัวข้อที่ยื่นไว้
+bids = [
+  (Alpha,   Chatbot,   4),
+  (Alpha,   Energy,    1),
+  (Bravo,   Parking,   4),
+  (Bravo,   Canteen,   4),
+  (Bravo,   Library,   4),
+  (Bravo,   SmartFarm, 5),
+  (Charlie, Chatbot,   4),
+  (Charlie, Canteen,   5),
+  (Charlie, Drone,     2),
+  (Charlie, Shuttle,   1),
+  (Charlie, Clinic,    4),
+  (Delta,   Chatbot,   4),
+  (Delta,   Canteen,   5),
+  (Delta,   Clinic,    2),
+  (Echo,    Parking,   4),
+  (Echo,    Drone,     3),
+  (Echo,    Clinic,    5),
+  (Foxtrot, Chatbot,   5),
+  (Foxtrot, Canteen,   4),
+  (Foxtrot, Shuttle,   2),
+  (Foxtrot, Locker,    3),
+  (Golf,    Parking,   4),
+  (Golf,    SmartFarm, 3),
+  (Golf,    Shuttle,   4),
+  (Golf,    Clinic,    5),
+  (Golf,    Locker,    1),
+  (Hotel,   Chatbot,   5),
+  (Hotel,   Drone,     4),
+  (Hotel,   Shuttle,   1),
+  (Hotel,   Energy,    3),
+  (Hotel,   Clinic,    2)
+];
